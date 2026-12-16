@@ -88,6 +88,22 @@
     footer small{color:#a8d1bc}
     .social{display:flex;gap:16px;font-size:13px;font-weight:700}
     [dir="rtl"] body,[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
+
+    .book-section{background:#f7fbf8}
+    .book-grid{display:grid;grid-template-columns:minmax(180px,.72fr) minmax(260px,1.3fr) minmax(150px,.58fr);gap:26px;align-items:center}
+    .book-cover-main,.book-cover-back{margin:0;text-align:center}
+    .book-cover-main img{width:100%;max-width:330px;max-height:520px;object-fit:contain;border-radius:10px;box-shadow:var(--shadow);background:#d5f3ed}
+    .book-cover-back img{width:100%;max-width:230px;max-height:390px;object-fit:contain;border-radius:8px;box-shadow:var(--shadow);background:#d5f3ed}
+    .book-cover-main span,.book-cover-back span{display:block;color:var(--muted);font-size:12px;margin-top:9px}
+    .book-details{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 8px 26px rgba(8,75,49,.045)}
+    .book-details h3{margin:0 0 12px;color:var(--deep);font-size:24px}
+    .book-details p,.book-details li{color:var(--muted);font-size:14px}
+    .book-details ul{padding-inline-start:22px}
+    .book-credit{font-weight:800;color:var(--green)!important}
+    [dir="rtl"] .book-details{text-align:right}
+    @media(max-width:800px){.book-grid{grid-template-columns:1fr 1fr}.book-details{grid-column:1/-1;grid-row:1}.book-cover-main img{max-width:260px}.book-cover-back img{max-width:190px}}
+    @media(max-width:480px){.book-grid{grid-template-columns:1fr}.book-details{grid-column:auto}.book-cover-main img{max-width:280px}.book-cover-back img{max-width:220px}}
+
     [dir="rtl"] .eyebrow:before{display:none}
     [dir="rtl"] .eyebrow:after{content:"";width:28px;height:2px;background:var(--blue)}
     [dir="rtl"] .experience{left:auto;right:-24px}
@@ -133,6 +149,7 @@
 <a data-en="About" data-fa="درباره من" href="#about">About</a>
 <a data-en="Programs" data-fa="حوزه‌ها" href="#programs">Programs</a>
 <a data-en="Training" data-fa="مدارک" href="#training">Training</a>
+<a data-en="Book" data-fa="کتاب" href="#book">Book</a>
 <a data-en="Academy" data-fa="آکادمی" href="#academy">Academy</a>
 <a data-en="Contact" data-fa="تماس" href="#contact">Contact</a>
 </nav>
@@ -169,9 +186,21 @@
 <article class="card"><div class="icon">🧘</div><h3 data-en="Yoga" data-fa="یوگا">Yoga</h3><p data-en="Ashtanga Yoga, Hatha Yoga, mindful movement and traditional yoga principles." data-fa="آشتانگا یوگا، هاتا یوگا، حرکت آگاهانه و اصول سنتی یوگا.">Ashtanga Yoga, Hatha Yoga, mindful movement and traditional yoga principles.</p></article>
 <article class="card"><div class="icon">☯</div><h3 data-en="Meditation &amp; Mindfulness" data-fa="مدیتیشن و ذهن‌آگاهی">Meditation &amp; Mindfulness</h3><p data-en="Sahaj Samadhi, mantra meditation, mindfulness and contemplative practices." data-fa="سهاج سمادی، مدیتیشن مانترا، ذهن‌آگاهی و تمرین‌های مراقبه.">Sahaj Samadhi, mantra meditation, mindfulness and contemplative practices.</p></article>
 <article class="card"><div class="icon">〰</div><h3 data-en="Breathwork &amp; Pranayama" data-fa="تنفس آگاهانه و پرانایاما">Breathwork &amp; Pranayama</h3><p data-en="Conscious breathing, pranayama and Sudarshan Kriya instruction." data-fa="تنفس آگاهانه، پرانایاما و آموزش سودارشان کریا.">Conscious breathing, pranayama and Sudarshan Kriya instruction.</p></article>
-<article class="card"><div class="icon">✧</div><h3 data-en="Reiki &amp; Energy Practices" data-fa="ریکی و تمرین‌های انرژی">Reiki &amp; Energy Practices</h3><p data-en="Usui, Karuna, Egyptian and Chitan Reiki training and complementary energy traditions." data-fa="آموزش‌های ریکی اوسویی، کارونا، مصری و چیتان و آشنایی با سنت‌های مکمل انرژی.">Usui, Karuna, Egyptian and Chitan Reiki training and complementary energy traditions.</p></article>
+<article class="card"><div class="icon">✧</div><h3 data-en="Reiki &amp; Energy Practices" data-fa="ریکی و تمرین‌های انرژی">Reiki &amp; Energy Practices</h3><p data-en="Usui, Karuna and Egyptian Reiki, including Chitan Chougany Reiki Mastery." data-fa="ریکی اوسویی، ریکی کارونا سطح ۲، ریکی مصری سطح ۲ و استادی ریکی چیتان چوگانی.">Usui Reiki, Karuna Reiki Level 2, Egyptian Reiki Level 2 and Chitan Chougany Reiki Mastery.</p></article>
 <article class="card"><div class="icon">♫</div><h3 data-en="Sound &amp; Mantra" data-fa="صدا و مانترا">Sound &amp; Mantra</h3><p data-en="Mantra, sound-based meditation and Tibetan contemplative traditions." data-fa="مانترا، مراقبه مبتنی بر صدا و سنت‌های مراقبه تبتی.">Mantra, sound-based meditation and Tibetan contemplative traditions.</p></article>
 <article class="card"><div class="icon">❋</div><h3 data-en="Self-Knowledge" data-fa="خودشناسی و توسعه فردی">Self-Knowledge</h3><p data-en="Personal development, reflective writing, psychology studies and self-inquiry." data-fa="توسعه فردی، نوشتار تأملی، مطالعات روان‌شناسی و خودکاوی.">Personal development, reflective writing, psychology studies and self-inquiry.</p></article>
+<article class="card"><div class="icon">⌂</div><h3 data-en="Feng Shui" data-fa="فنگ‌شویی">Feng Shui</h3><p data-en="Traditional principles for arranging spaces with attention to balance and harmony." data-fa="آشنایی با اصول سنتی چیدمان فضا با توجه به تعادل و هماهنگی.">Traditional principles for arranging spaces with attention to balance and harmony.</p></article>
+<article class="card"><div class="icon">☀</div><h3 data-en="Color Therapy" data-fa="رنگ‌درمانی">Color Therapy</h3><p data-en="Exploring the symbolic and experiential use of color in wellbeing practices." data-fa="بررسی کاربرد نمادین و تجربه‌محور رنگ‌ها در تمرین‌های تندرستی.">Exploring the symbolic and experiential use of color in wellbeing practices.</p></article>
+<article class="card"><div class="icon">✧</div><h3 data-en="Holistic Healing Practices" data-fa="درمانگری و رویکردهای کل‌نگر">Holistic Healing Practices</h3><p data-en="An introduction to complementary, traditional and energy-based wellbeing practices." data-fa="آشنایی با رویکردهای مکمل، سنتی و انرژی‌محور در حوزه تندرستی.">An introduction to complementary, traditional and energy-based wellbeing practices.</p></article>
+<article class="card"><div class="icon">❧</div><h3 data-en="Traditional Persian Medicine" data-fa="طب سنتی ایرانی به روایت ابن‌سینا">Traditional Persian Medicine</h3><p data-en="Learning about the history and concepts of traditional Persian medicine associated with Avicenna (Ibn Sina)." data-fa="آشنایی تاریخی و آموزشی با مفاهیم طب سنتی ایرانی در آثار ابن‌سینا؛ بدون جایگزینی برای تشخیص و درمان پزشکی.">Learning about the history and concepts of traditional Persian medicine associated with Avicenna (Ibn Sina).</p></article>
+<article class="card"><div class="icon">🥬</div><h3 data-en="Healthy Plant-Based Nutrition" data-fa="تغذیه سالم و گیاه‌خواری">Healthy Plant-Based Nutrition</h3><p data-en="Exploring balanced, nourishing plant-based food choices and mindful eating." data-fa="آشنایی با انتخاب‌های غذایی گیاهی، متعادل و مغذی و تمرین‌های غذا خوردن آگاهانه.">Exploring balanced, nourishing plant-based food choices and mindful eating.</p></article>
+<article class="card"><div class="icon">ॐ</div><h3 data-en="Mantra Therapy" data-fa="مانترا‌درمانی">Mantra Therapy</h3><p data-en="Using mantra recitation, sound and focused attention as contemplative practices." data-fa="به‌کارگیری ذکر مانترا، آوا و تمرکز ذهن در قالب تمرین‌های مراقبه‌ای.">Using mantra recitation, sound and focused attention as contemplative practices.</p></article>
+<article class="card"><div class="icon">🪷</div><h3 data-en="Tibetan Puja" data-fa="پوجای تبتی">Tibetan Puja</h3><p data-en="An introduction to Tibetan devotional ceremonies, rituals and contemplative traditions." data-fa="آشنایی با آیین‌ها، مراسم نیایشی و سنت‌های مراقبه‌ای تبتی.">An introduction to Tibetan devotional ceremonies, rituals and contemplative traditions.</p></article>
+<article class="card"><div class="icon">✎</div><h3 data-en="Therapeutic Writing" data-fa="نوشتن‌درمانی">Therapeutic Writing</h3><p data-en="Reflective and expressive writing for self-exploration and personal insight." data-fa="نوشتار تأملی و بیانگر برای خودکاوی و افزایش بینش فردی.">Reflective and expressive writing for self-exploration and personal insight.</p></article>
+<article class="card"><div class="icon">◉</div><h3 data-en="Personality Studies" data-fa="شخصیت‌شناسی">Personality Studies</h3><p data-en="Exploring personality frameworks as tools for reflection and self-understanding." data-fa="بررسی الگوهای شخصیت به‌عنوان ابزاری برای تأمل و شناخت بهتر خود.">Exploring personality frameworks as tools for reflection and self-understanding.</p></article>
+<article class="card"><div class="icon">☾</div><h3 data-en="Past-Life Exploration" data-fa="کاوش زندگی‌های گذشته">Past-Life Exploration</h3><p data-en="Exploring past-life concepts found in spiritual traditions as a reflective subject." data-fa="بررسی مفهوم زندگی‌های گذشته در سنت‌های معنوی، به‌عنوان موضوعی تأملی و اعتقادی.">Exploring past-life concepts found in spiritual traditions as a reflective subject.</p></article>
+<article class="card"><div class="icon">✶</div><h3 data-en="Astrology" data-fa="ستاره‌شناسی و طالع‌بینی">Astrology</h3><p data-en="Learning about astrological traditions, symbols and their cultural interpretations." data-fa="آشنایی با سنت‌ها، نمادها و تفسیرهای فرهنگیِ طالع‌بینی.">Learning about astrological traditions, symbols and their cultural interpretations.</p></article>
+<article class="card"><div class="icon">✧</div><h3 data-en="Metaphysics" data-fa="متافیزیک">Metaphysics</h3><p data-en="Exploring philosophical and spiritual questions about existence, consciousness and reality." data-fa="کاوش در پرسش‌های فلسفی و معنوی درباره هستی، آگاهی و واقعیت.">Exploring philosophical and spiritual questions about existence, consciousness and reality.</p></article>
 </div>
 </div>
 </section>
@@ -183,9 +212,34 @@
 <div class="about-copy">
 <span class="eyebrow" data-en="The journey" data-fa="مسیر من">The journey</span>
 <h2 data-en="Practice rooted in tradition, shared with awareness." data-fa="تمرینی ریشه‌دار در سنت، همراه با آگاهی">Practice rooted in tradition, shared with awareness.</h2>
-<p data-en="I am a bilingual Yoga and Meditation Educator with more than 18 years of experience in practice, study and teaching. My training includes studies in India and Nepal, including a 200-hour yoga teacher training at Nepal Yoga Home in Kathmandu in 2024, and specialized programs at the Art of Living International Ashram in Bangalore." data-fa="من مدرس دوزبانه یوگا و مدیتیشن با بیش از ۱۸ سال تجربه در تمرین، مطالعه و آموزش هستم. آموزش‌های من شامل دوره‌هایی در هند و نپال، از جمله دوره ۲۰۰ ساعته تربیت مدرس یوگا در مؤسسه بین‌المللی خانه یوگا نپال در کاتماندو در سال ۲۰۲۴ و برنامه‌های تخصصی در آشرام مؤسسه بین‌المللی هنر زندگی در بنگلور است.">I am a bilingual Yoga and Meditation Educator with more than 18 years of experience in practice, study and teaching. My training includes studies in India and Nepal, including a 200-hour yoga teacher training at Nepal Yoga Home in Kathmandu in 2024, and specialized programs at the Art of Living International Ashram in Bangalore.</p>
-<p data-en="My background in Software Engineering supports a structured and analytical approach to education. I am also a Persian-English poet and published author." data-fa="پیشینه من در مهندسی نرم‌افزار به شکل‌گیری رویکردی ساختارمند و تحلیلی در آموزش کمک کرده است. همچنین شاعر دوزبانه فارسی و انگلیسی و نویسنده اثری منتشرشده هستم.">My background in Software Engineering supports a structured and analytical approach to education. I am also a Persian-English poet and published author.</p>
+<p data-en="I am a bilingual Yoga and Meditation Educator with more than 18 years of experience in practice, study and teaching. My training includes studies in India and Nepal, including a 200-hour yoga teacher training at Nepal Yoga Home in Kathmandu in 2024, and specialized programs at the Art of Living International Ashram in Bangalore." data-fa="من مدرس دوزبانه یوگا و مدیتیشن با بیش از ۱۸ سال تجربه در تمرین، مطالعه و آموزش هستم. آموزش‌های من شامل دوره‌هایی در هند و نپال، از جمله دوره ۲۰۰ ساعته تربیت مدرس یوگا در مؤسسه بین‌المللی خانه یوگا نپال کاتماندو در سال ۲۰۲۴ و برنامه‌های تخصصی در آشرام مؤسسه بین‌المللی هنر زندگی در بنگلور است.">I am a bilingual Yoga and Meditation Educator with more than 18 years of experience in practice, study and teaching. My training includes studies in India and Nepal, including a 200-hour yoga teacher training at Nepal Yoga Home in Kathmandu in 2024, and specialized programs at the Art of Living International Ashram in Bangalore.</p>
+<p data-en="My background in Software Engineering supports a structured and analytical approach to education. I am also a Persian-English poet and co-author of the bilingual poetry book Prayers of Love." data-fa="پیشینه من در مهندسی نرم‌افزار به شکل‌گیری رویکردی ساختارمند و تحلیلی در آموزش کمک کرده است. همچنین نویسنده و شاعر دوزبانه فارسی و انگلیسی و از نویسندگان کتاب شعر «نیایش و عشق» هستم.">My background in Software Engineering supports a structured and analytical approach to education. I am also a Persian-English poet and co-author of the bilingual poetry book Prayers of Love.</p>
 <div class="pill-row"><span class="pill" data-en="Persian &amp; English" data-fa="فارسی و انگلیسی">Persian &amp; English</span><span class="pill" data-en="India &amp; Nepal Training" data-fa="آموزش در هند و نپال">India &amp; Nepal Training</span><span class="pill" data-en="Vegan Lifestyle" data-fa="سبک زندگی وگان">Vegan Lifestyle</span></div>
+</div>
+</div>
+</section>
+
+<section class="book-section" id="book">
+<div class="wrap">
+<div class="section-head">
+<span class="eyebrow" data-en="Poetry &amp; writing" data-fa="شعر و نویسندگی">Poetry &amp; writing</span>
+<h2 data-en="Prayers of Love" data-fa="نیایش و عشق">Prayers of Love</h2>
+<p data-en="A bilingual Persian-English poetry collection about devotion, longing and the silence of love." data-fa="مجموعه‌ای دوزبانه از شعرهای فارسی و انگلیسی درباره نیایش، دلدادگی و سکوت عشق.">A bilingual Persian-English poetry collection about devotion, longing and the silence of love.</p>
+</div>
+<div class="book-grid">
+<div class="book-cover-main"><img src="book-cover-front.jpg" alt="Prayers of Love poetry book front cover" data-alt-en="Prayers of Love poetry book front cover" data-alt-fa="تصویر روی جلد کتاب شعر نیایش و عشق"/><span data-en="Front cover" data-fa="روی جلد">Front cover</span></div>
+<div class="book-details">
+<h3 data-en="Prayers of Love" data-fa="نیایش و عشق">Prayers of Love</h3>
+<p data-en="Part One: Prayers of Lover to Beloved · Part Two: The Silence of Love" data-fa="بخش نخست: نیایش عاشق به معشوق · بخش دوم: سکوت عشق">Part One: Prayers of Lover to Beloved · Part Two: The Silence of Love</p>
+<p data-en="A bilingual (Persian-English) poetry book in two parts, each containing 50 poems: Prayers of Lover to Beloved and The Silence of Love." data-fa="کتاب شعر دوزبانه فارسی و انگلیسی در دو بخش، هر بخش شامل ۵۰ شعر: «نیایش عاشق به معشوق» و «سکوت عشق».">A bilingual (Persian-English) poetry book in two parts, each containing 50 poems: Prayers of Lover to Beloved and The Silence of Love.</p>
+<ul>
+<li data-en="Authors: Babak Yousefasr &amp; Gholam Reza Mohebi" data-fa="نویسندگان: بابک یوسف عصر و غلامرضا محبی">Authors: Babak Yousefasr &amp; Gholam Reza Mohebi</li>
+<li data-en="Translator: Amir Ali Siassi" data-fa="مترجم: امیرعلی سیاسی">Translator: Amir Ali Siassi</li>
+<li data-en="Publisher: Blue Boom Publishing" data-fa="ناشر: انتشارات آبی">Publisher: Blue Boom Publishing</li>
+</ul>
+<p class="book-credit" data-en="Babak Yousefasr is a poet and co-author of this bilingual collection." data-fa="بابک یوسف عصر، شاعر و از نویسندگان این مجموعه شعر دوزبانه است.">Babak Yousefasr is a poet and co-author of this bilingual collection.</p>
+</div>
+<div class="book-cover-back"><img src="book-cover-back.jpg" alt="Prayers of Love poetry book back cover" data-alt-en="Prayers of Love poetry book back cover" data-alt-fa="تصویر پشت جلد کتاب نیایش و عشق"/><span data-en="Back cover" data-fa="پشت جلد">Back cover</span></div>
 </div>
 </div>
 </section>
@@ -201,8 +255,9 @@
 <div class="credential"><strong data-en="2013 · Art of Living" data-fa="۲۰۱۳ · مؤسسه بین‌المللی هنر زندگی">2013 · Art of Living</strong><span data-en="Sudarshan Kriya Teacher Training · Bangalore, India" data-fa="دوره تربیت مدرس سودارشان کریا · بنگلور، هند">Sudarshan Kriya Teacher Training · Bangalore, India</span></div>
 <div class="credential"><strong data-en="2012 · Art of Living" data-fa="۲۰۱۲ · مؤسسه بین‌المللی هنر زندگی">2012 · Art of Living</strong><span data-en="Sri Sri Yoga Teacher Training · Bangalore, India" data-fa="دوره تربیت مدرس یوگای شری شری · بنگلور، هند">Sri Sri Yoga Teacher Training · Bangalore, India</span></div>
 <div class="credential"><strong data-en="2012 · Art of Living" data-fa="۲۰۱۲ · مؤسسه بین‌المللی هنر زندگی">2012 · Art of Living</strong><span data-en="Sahaj Samadhi Meditation &amp; advanced breathing programs · Bangalore, India" data-fa="مدیتیشن سهاج سمادی و دوره‌های پیشرفته تنفسی · بنگلور، هند">Sahaj Samadhi Meditation &amp; advanced breathing programs · Bangalore, India</span></div>
+<div class="credential"><strong data-en="Reiki &amp; Energy Studies" data-fa="آموزش‌های ریکی و انرژی‌درمانی">Reiki &amp; Energy Studies</strong><span data-en="Usui Reiki · Karuna Reiki Level 2 · Egyptian Reiki Level 2 · Chitan Chougany Reiki Mastery" data-fa="ریکی اوسویی · ریکی کارونا سطح ۲ · ریکی مصری سطح ۲ · استادی ریکی چیتان چوگانی">Usui Reiki · Karuna Reiki Level 2 · Egyptian Reiki Level 2 · Chitan Chougany Reiki Mastery</span></div>
 </div>
-<p data-en="Additional Reiki training and complementary studies can be documented in the expanded credentials section." data-fa="آموزش‌های تکمیلی ریکی و مطالعات مکمل در بخش کامل مدارک قابل مستندسازی هستند." style="text-align:center;color:var(--muted);font-size:13px;margin-top:18px">Additional Reiki training and complementary studies can be documented in the expanded credentials section.</p>
+
 </div>
 </section>
 <section class="academy" id="academy">
@@ -216,7 +271,7 @@
 </section>
 <section class="contact" id="contact">
 <div class="wrap contact-box">
-<div><h2 data-en="Connect &amp; collaborate" data-fa="ارتباط و همکاری">Connect &amp; collaborate</h2><p data-en="For classes, workshops, educational programs and international collaboration." data-fa="برای کلاس‌ها، کارگاه‌ها، برنامه‌های آموزشی و همکاری‌های بین‌المللی.">For classes, workshops, educational programs and international collaboration.</p><p style="margin-top:10px"><strong>babakyousefasr645@gmail.com</strong><br/><a href="tel:+989115741245" dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block">+98 911 574 1245</a></p></div>
+<div><h2 data-en="Connect &amp; collaborate" data-fa="ارتباط و همکاری">Connect &amp; collaborate</h2><p data-en="For classes, workshops, educational programs and international collaboration." data-fa="برای کلاس‌ها، کارگاه‌ها، برنامه‌های آموزشی و همکاری‌های بین‌المللی.">For classes, workshops, educational programs and international collaboration.</p><p style="margin-top:10px"><strong>babakyousefasr645@gmail.com</strong><br/><a href="tel:+989115741245" dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block"><span dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block">+98 911 574 1245</span></a></p></div>
 <div class="actions">
 <a class="btn primary" data-en="WhatsApp" data-fa="واتساپ" href="https://wa.me/989115741245" rel="noopener" target="_blank">WhatsApp</a>
 <a class="btn secondary" data-en="Email" data-fa="ایمیل" href="mailto:babakyousefasr645@gmail.com">Email</a>
