@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Babak Yousefasr — Yoga, meditation, breathwork and conscious living. Bilingual education in Persian and English.">
+  <meta name="theme-color" content="#087b4b">
+  <title>Babak Yousefasr | Yoga & Meditation</title>
+  <style>
+    :root{
+      --green:#087b4b; --deep:#075b3b; --leaf:#42a94c;
+      --blue:#168fc5; --aqua:#19a99a; --ink:#173b32;
+      --muted:#60766d; --paper:#f5fbf7; --white:#fff;
+      --line:#dcebe2; --shadow:0 18px 55px rgba(8,75,49,.12);
+      --radius:24px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,"Noto Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,92%);margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,var(--leaf),var(--aqua),var(--blue))}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--deep);letter-spacing:.2px}
+    .brand img{width:54px;height:48px;object-fit:contain}
+    .brand small{display:block;font-size:10px;letter-spacing:1.8px;color:var(--blue);font-weight:700}
+    nav{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:700;color:#315b4b}
+    nav a:hover{color:var(--blue)}
+    .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;color:var(--deep);font-weight:800;cursor:pointer}
+    .menu{display:none;border:0;background:none;font-size:25px;color:var(--deep)}
+    .hero{padding:62px 0 56px;background:
+      radial-gradient(circle at 80% 10%,rgba(22,143,197,.12),transparent 30%),
+      linear-gradient(135deg,#f7fcf8 0%,#eaf7ef 58%,#e9f6f9 100%);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--blue)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-2.5px;margin:18px 0 12px;color:var(--deep)}
+    .subtitle{font-size:clamp(17px,2vw,22px);font-weight:800;color:var(--blue);margin:0 0 18px}
+    .lead{font-size:17px;color:#4e6a5e;max-width:620px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:999px;font-weight:800;font-size:14px;transition:.2s}
+    .btn.primary{background:linear-gradient(100deg,var(--green),var(--aqua));color:white;box-shadow:0 10px 24px rgba(8,123,75,.2)}
+    .btn.secondary{border:1px solid #a9d5bd;background:white;color:var(--deep)}
+    .btn:hover{transform:translateY(-2px)}
+    .portrait-wrap{position:relative;max-width:480px;margin:auto}
+    .portrait-wrap:before{content:"";position:absolute;inset:8% -5% -4% 10%;background:linear-gradient(145deg,#bce6c8,#b8e4ed);border-radius:48% 48% 26px 26px;transform:rotate(3deg)}
+    .portrait{position:relative;width:100%;height:590px;object-fit:cover;object-position:center 25%;border-radius:48% 48% 24px 24px;box-shadow:var(--shadow);border:8px solid rgba(255,255,255,.75)}
+    .experience{position:absolute;bottom:25px;left:-24px;background:white;border:1px solid var(--line);padding:15px 20px;border-radius:18px;box-shadow:var(--shadow);font-size:13px;color:var(--muted)}
+    .experience strong{display:block;font-size:24px;color:var(--green);line-height:1.2}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:720px;margin:0 auto 38px}
+    .section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.15;color:var(--deep);margin:10px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:0 8px 26px rgba(8,75,49,.045)}
+    .icon{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:#e6f5eb;color:var(--green);font-size:23px;margin-bottom:16px}
+    .card:nth-child(3n+2) .icon{background:#e5f4fa;color:var(--blue)}
+    .card:nth-child(3n) .icon{background:#e4f6f2;color:var(--aqua)}
+    .card h3{margin:0 0 8px;color:var(--deep);font-size:19px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .about{background:#fff}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:center}
+    .lotus-panel{min-height:330px;border-radius:30px;background:linear-gradient(145deg,#e1f4e7,#e3f4fa);display:grid;place-items:center;padding:30px;text-align:center}
+    .lotus-panel img{width:150px;height:105px;object-fit:contain;mix-blend-mode:multiply}
+    .lotus-panel strong{display:block;color:var(--deep);font-size:22px;margin-top:12px}
+    .about-copy h2{font-size:38px;line-height:1.15;margin:8px 0 16px;color:var(--deep)}
+    .about-copy p{color:var(--muted)}
+    .pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+    .pill{background:#edf7f0;color:var(--green);border:1px solid #d6ebdd;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800}
+    .academy{background:linear-gradient(120deg,#075b3b,#087b67 60%,#168fc5);color:white;position:relative;overflow:hidden}
+    .academy:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.16);border-radius:50%;right:-120px;top:-180px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 90px rgba(255,255,255,.025)}
+    .academy-inner{position:relative;z-index:1;max-width:850px;margin:auto;text-align:center}
+    .academy h2{font-size:clamp(36px,5vw,55px);margin:12px 0;color:#fff;letter-spacing:1px}
+    .academy .tag{color:#d5f3e4;font-weight:800;letter-spacing:1.5px}
+    .academy p{color:#e4f5ed;font-size:16px}
+    .academy .btn{background:white;color:var(--deep);margin-top:12px}
+    .credentials{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .credential{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}
+    .credential strong{display:block;color:var(--deep)}
+    .credential span{font-size:13px;color:var(--muted)}
+    .contact{background:#eef8f1}
+    .contact-box{background:white;border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px;box-shadow:var(--shadow)}
+    .contact-box h2{margin:0 0 8px;color:var(--deep);font-size:30px}
+    .contact-box p{margin:0;color:var(--muted)}
+    footer{background:#063c2b;color:#d9eee2;padding:35px 0}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    footer small{color:#a8d1bc}
+    .social{display:flex;gap:16px;font-size:13px;font-weight:700}
+    [dir="rtl"] body,[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
+    [dir="rtl"] .eyebrow:before{display:none}
+    [dir="rtl"] .eyebrow:after{content:"";width:28px;height:2px;background:var(--blue)}
+    [dir="rtl"] .experience{left:auto;right:-24px}
+    [dir="rtl"] .about-copy{text-align:right}
+    @media(max-width:900px){nav{gap:12px;font-size:12px}.hero-grid{gap:28px}.portrait{height:500px}.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){
+      .nav{min-height:70px}.menu{display:block}nav{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}.hero{padding:42px 0}.hero-grid,.about-grid{grid-template-columns:1fr}
+      .hero-copy{text-align:center}.hero-copy .eyebrow{justify-content:center}.lead{margin:auto}.actions{justify-content:center}
+      .portrait-wrap{width:min(88%,390px);margin-top:12px}.portrait{height:460px}
+      .experience{left:-12px;bottom:15px}[dir="rtl"] .experience{left:auto;right:-12px}
+      section{padding:58px 0}.cards{grid-template-columns:1fr}.credentials{grid-template-columns:1fr}
+      .lotus-panel{min-height:240px}.about-copy{text-align:center}.pill-row{justify-content:center}
+      .contact-box{padding:25px;display:block;text-align:center}.contact-box .btn{margin-top:20px}
+      .footer-row{justify-content:center;text-align:center}.social{justify-content:center}
+    }
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">
+      <img src="assets/babak-lotus-logo.png" alt="Babak Yousefasr lotus logo">
+      <span>Babak Yousefasr<small>YOGA &amp; MEDITATION</small></span>
+    </a>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home" data-en="Home" data-fa="خانه">Home</a>
+      <a href="#about" data-en="About" data-fa="درباره من">About</a>
+      <a href="#programs" data-en="Programs" data-fa="حوزه‌ها">Programs</a>
+      <a href="#training" data-en="Training" data-fa="مدارک">Training</a>
+      <a href="#academy" data-en="Academy" data-fa="آکادمی">Academy</a>
+      <a href="#contact" data-en="Contact" data-fa="تماس">Contact</a>
+    </nav>
+    <button class="lang" id="langToggle" onclick="toggleLanguage()">فارسی</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" data-en="International Yoga & Meditation Educator" data-fa="مدرس بین‌المللی یوگا و مدیتیشن">International Yoga &amp; Meditation Educator</span>
+        <h1>Babak<br>Yousefasr</h1>
+        <p class="subtitle" data-en="Breathwork · Sudarshan Kriya · Yoga · Meditation" data-fa="تکنیک‌های تنفسی · سودارشان کریا · یوگا · مدیتیشن">Breathwork · Sudarshan Kriya · Yoga · Meditation</p>
+        <p class="lead" data-en="With over 18 years of experience in yoga, meditation and conscious living, I share traditional practices through bilingual Persian and English education." data-fa="با بیش از ۱۸ سال تجربه در یوگا، مدیتیشن و زندگی آگاهانه، آموزه‌های سنتی را از طریق آموزش دوزبانه فارسی و انگلیسی ارائه می‌کنم.">With over 18 years of experience in yoga, meditation and conscious living, I share traditional practices through bilingual Persian and English education.</p>
+        <div class="actions">
+          <a class="btn primary" href="#programs" data-en="Explore my work" data-fa="آشنایی با فعالیت‌ها">Explore my work</a>
+          <a class="btn secondary" href="#contact" data-en="Get in touch" data-fa="ارتباط با من">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="assets/babak-portrait.jpg" alt="Babak Yousefasr">
+        <div class="experience"><strong>18+ Years</strong><span data-en="Practice & teaching experience" data-fa="تجربه تمرین و آموزش">Practice &amp; teaching experience</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-en="Areas of practice" data-fa="حوزه‌های فعالیت">Areas of practice</span>
+        <h2 data-en="A holistic path of learning" data-fa="مسیر جامع یادگیری و آگاهی">A holistic path of learning</h2>
+        <p data-en="Explore traditional disciplines and complementary approaches to conscious living." data-fa="با سنت‌های آموزشی و رویکردهای مکمل برای زندگی آگاهانه آشنا شوید.">Explore traditional disciplines and complementary approaches to conscious living.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">🧘</div><h3 data-en="Yoga" data-fa="یوگا">Yoga</h3><p data-en="Ashtanga Yoga, Hatha Yoga, mindful movement and traditional yoga principles." data-fa="آشتانگا یوگا، هاتا یوگا، حرکت آگاهانه و اصول سنتی یوگا.">Ashtanga Yoga, Hatha Yoga, mindful movement and traditional yoga principles.</p></article>
+        <article class="card"><div class="icon">☯</div><h3 data-en="Meditation & Mindfulness" data-fa="مدیتیشن و ذهن‌آگاهی">Meditation &amp; Mindfulness</h3><p data-en="Sahaj Samadhi, mantra meditation, mindfulness and contemplative practices." data-fa="سهاج سمادی، مدیتیشن مانترا، ذهن‌آگاهی و تمرین‌های مراقبه.">Sahaj Samadhi, mantra meditation, mindfulness and contemplative practices.</p></article>
+        <article class="card"><div class="icon">〰</div><h3 data-en="Breathwork & Pranayama" data-fa="تنفس آگاهانه و پرانایاما">Breathwork &amp; Pranayama</h3><p data-en="Conscious breathing, pranayama and Sudarshan Kriya instruction." data-fa="تنفس آگاهانه، پرانایاما و آموزش سودارشان کریا.">Conscious breathing, pranayama and Sudarshan Kriya instruction.</p></article>
+        <article class="card"><div class="icon">✧</div><h3 data-en="Reiki & Energy Practices" data-fa="ریکی و تمرین‌های انرژی">Reiki &amp; Energy Practices</h3><p data-en="Usui, Karuna, Egyptian and Chitan Reiki training and complementary energy traditions." data-fa="آموزش‌های ریکی اوسویی، کارونا، مصری و چیتان و آشنایی با سنت‌های مکمل انرژی.">Usui, Karuna, Egyptian and Chitan Reiki training and complementary energy traditions.</p></article>
+        <article class="card"><div class="icon">♫</div><h3 data-en="Sound & Mantra" data-fa="صدا و مانترا">Sound &amp; Mantra</h3><p data-en="Mantra, sound-based meditation and Tibetan contemplative traditions." data-fa="مانترا، مراقبه مبتنی بر صدا و سنت‌های مراقبه تبتی.">Mantra, sound-based meditation and Tibetan contemplative traditions.</p></article>
+        <article class="card"><div class="icon">❋</div><h3 data-en="Self-Knowledge" data-fa="خودشناسی و توسعه فردی">Self-Knowledge</h3><p data-en="Personal development, reflective writing, psychology studies and self-inquiry." data-fa="توسعه فردی، نوشتار تأملی، مطالعات روان‌شناسی و خودکاوی.">Personal development, reflective writing, psychology studies and self-inquiry.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="lotus-panel">
+        <div><img src="assets/babak-lotus-logo.png" alt="Lotus logo"><strong>Yoga · Meditation · Mindfulness</strong><span data-en="India · Nepal · Sri Lanka" data-fa="هند · نپال · سری‌لانکا">India · Nepal · Sri Lanka</span></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow" data-en="The journey" data-fa="مسیر من">The journey</span>
+        <h2 data-en="Practice rooted in tradition, shared with awareness." data-fa="تمرینی ریشه‌دار در سنت، همراه با آگاهی">Practice rooted in tradition, shared with awareness.</h2>
+        <p data-en="I am a bilingual Yoga and Meditation Educator with more than 18 years of experience in practice, study and teaching. My training includes studies in India and Nepal, including a 200-hour yoga teacher training at Nepal Yoga Home in Kathmandu in 2024, and specialized programs at the Art of Living International Ashram in Bangalore." data-fa="من مدرس دوزبانه یوگا و مدیتیشن با بیش از ۱۸ سال تجربه در تمرین، مطالعه و آموزش هستم. آموزش‌های من شامل دوره‌هایی در هند و نپال، از جمله دوره ۲۰۰ ساعته تربیت مدرس یوگا در نپال یوگا هوم کاتماندو در سال ۲۰۲۴ و برنامه‌های تخصصی در آشرام بین‌المللی آرت آو لیوینگ در بنگلور است.">I am a bilingual Yoga and Meditation Educator with more than 18 years of experience in practice, study and teaching. My training includes studies in India and Nepal, including a 200-hour yoga teacher training at Nepal Yoga Home in Kathmandu in 2024, and specialized programs at the Art of Living International Ashram in Bangalore.</p>
+        <p data-en="My background in Software Engineering supports a structured and analytical approach to education. I am also a Persian-English poet and published author." data-fa="پیشینه من در مهندسی نرم‌افزار به شکل‌گیری رویکردی ساختارمند و تحلیلی در آموزش کمک کرده است. همچنین شاعر دوزبانه فارسی و انگلیسی و نویسنده اثری منتشرشده هستم.">My background in Software Engineering supports a structured and analytical approach to education. I am also a Persian-English poet and published author.</p>
+        <div class="pill-row"><span class="pill">Persian &amp; English</span><span class="pill">India &amp; Nepal Training</span><span class="pill">Vegan Lifestyle</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="training">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-en="Selected education" data-fa="آموزش‌های تخصصی">Selected education</span>
+        <h2 data-en="Training & certifications" data-fa="دوره‌ها و گواهینامه‌ها">Training &amp; certifications</h2>
+        <p data-en="Selected training based on the professional information provided." data-fa="برگزیده‌ای از دوره‌های آموزشی بر اساس اطلاعات حرفه‌ای ارائه‌شده.">Selected training based on the professional information provided.</p>
+      </div>
+      <div class="credentials">
+        <div class="credential"><strong>2024 · Nepal Yoga Home</strong><span data-en="200-Hour Ashtanga Yoga, Hatha Yoga & Meditation Teacher Training · Kathmandu, Nepal" data-fa="دوره ۲۰۰ ساعته تربیت مدرس آشتانگا یوگا، هاتا یوگا و مدیتیشن · کاتماندو، نپال">200-Hour Ashtanga Yoga, Hatha Yoga &amp; Meditation Teacher Training · Kathmandu, Nepal</span></div>
+        <div class="credential"><strong>2013 · Art of Living</strong><span data-en="Sudarshan Kriya Teacher Training · Bangalore, India" data-fa="دوره تربیت مدرس سودارشان کریا · بنگلور، هند">Sudarshan Kriya Teacher Training · Bangalore, India</span></div>
+        <div class="credential"><strong>2012 · Art of Living</strong><span data-en="Sri Sri Yoga Teacher Training · Bangalore, India" data-fa="دوره تربیت مدرس یوگای شری شری · بنگلور، هند">Sri Sri Yoga Teacher Training · Bangalore, India</span></div>
+        <div class="credential"><strong>2012 · Art of Living</strong><span data-en="Sahaj Samadhi Meditation & advanced breathing programs · Bangalore, India" data-fa="مدیتیشن سهاج سمادی و دوره‌های پیشرفته تنفسی · بنگلور، هند">Sahaj Samadhi Meditation &amp; advanced breathing programs · Bangalore, India</span></div>
+      </div>
+      <p style="text-align:center;color:var(--muted);font-size:13px;margin-top:18px" data-en="Additional Reiki training and complementary studies can be documented in the expanded credentials section." data-fa="آموزش‌های تکمیلی ریکی و مطالعات مکمل در بخش کامل مدارک قابل مستندسازی هستند.">Additional Reiki training and complementary studies can be documented in the expanded credentials section.</p>
+    </div>
+  </section>
+
+  <section class="academy" id="academy">
+    <div class="wrap academy-inner">
+      <span class="tag">A NEW LEARNING JOURNEY</span>
+      <h2>PRATHAYA</h2>
+      <h3 data-en="SPIRITUAL ACADEMY" data-fa="آکادمی معنوی">SPIRITUAL ACADEMY</h3>
+      <p data-en="An international learning space for yoga, meditation, breathwork, self-knowledge, holistic living and spiritual traditions. Coming soon." data-fa="فضایی آموزشی و بین‌المللی برای یوگا، مدیتیشن، تمرین‌های تنفسی، خودشناسی، زندگی کل‌نگر و سنت‌های معنوی. به‌زودی.">An international learning space for yoga, meditation, breathwork, self-knowledge, holistic living and spiritual traditions. Coming soon.</p>
+      <a class="btn" href="mailto:babakyousefasr645@gmail.com?subject=Prathaya%20Academy" data-en="Ask about the Academy" data-fa="درباره آکادمی بپرسید">Ask about the Academy</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-box">
+      <div><h2 data-en="Connect & collaborate" data-fa="ارتباط و همکاری">Connect &amp; collaborate</h2><p data-en="For classes, workshops, educational programs and international collaboration." data-fa="برای کلاس‌ها، کارگاه‌ها، برنامه‌های آموزشی و همکاری‌های بین‌المللی.">For classes, workshops, educational programs and international collaboration.</p><p style="margin-top:10px"><strong>babakyousefasr645@gmail.com</strong><br>+98 911 574 1245</p></div>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/989115741245" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn secondary" href="mailto:babakyousefasr645@gmail.com">Email</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-row">
+    <div><strong>Babak Yousefasr</strong><br><small>Yoga · Meditation · Breathwork</small></div>
+    <div class="social"><a href="https://www.instagram.com/babak_yousefasr2/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/+989115741245" target="_blank" rel="noopener">Telegram</a><a href="mailto:babakyousefasr645@gmail.com">Email</a></div>
+    <small>© <span id="year"></span> Babak Yousefasr</small>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  let currentLang = 'en';
+  function toggleLanguage(){
+    currentLang = currentLang === 'en' ? 'fa' : 'en';
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === 'fa' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.textContent = el.dataset[currentLang];
+    });
+    document.getElementById('langToggle').textContent = currentLang === 'en' ? 'فارسی' : 'English';
+  }
+</script>
+</body>
+</html>
