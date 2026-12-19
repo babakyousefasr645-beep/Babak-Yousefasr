@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://babakyousefasr645-beep.github.io/Babak-Yousefasr/sitemap.xml
